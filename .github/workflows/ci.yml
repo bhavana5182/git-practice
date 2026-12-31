@@ -1,0 +1,14 @@
+name: First CI workflow
+
+on:
+   push:
+     branches:
+         -main
+
+jobs:
+  first-job:
+      runs-on: ubuntu-latest
+
+      steps:
+         - name: Display message
+         run: echo "GitHub Actions is working!"
